@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Active Study Session - Cognix</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "2xl": "2rem",
+                        "3xl": "2.5rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        'glass': '0 8px 32px 0 rgba(31, 38, 135, 0.07)',
+                        'glass-dark': '0 8px 32px 0 rgba(0, 0, 0, 0.3)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hide for cleaner UI */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        /* Glassmorphism utilities */
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+        }
+        
+        .dark .glass-panel {
+            background: rgba(16, 22, 34, 0.75);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111318] dark:text-white transition-colors duration-300 min-h-screen overflow-hidden relative selection:bg-primary/20">
+<!-- Ambient Background Gradients -->
+<div class="fixed top-[-10%] left-[-10%] w-[500px] h-[500px] rounded-full bg-primary/10 dark:bg-primary/5 blur-3xl pointer-events-none z-0"></div>
+<div class="fixed bottom-[-10%] right-[-10%] w-[400px] h-[400px] rounded-full bg-blue-400/10 dark:bg-blue-600/5 blur-3xl pointer-events-none z-0"></div>
+<div class="fixed top-[40%] left-[60%] w-[300px] h-[300px] rounded-full bg-purple-400/10 dark:bg-purple-600/5 blur-3xl pointer-events-none z-0"></div>
+<!-- Main Container -->
+<main class="relative z-10 flex flex-col h-screen w-full max-w-md mx-auto">
+<!-- Header -->
+<header class="flex items-center justify-between px-6 pt-6 pb-2 shrink-0">
+<!-- Close Button -->
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined text-[28px]">close</span>
+</button>
+<!-- Progress Pill -->
+<div class="glass-panel px-4 py-1.5 rounded-full flex items-center gap-2 shadow-sm">
+<span class="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider">Session</span>
+<div class="h-1 w-1 rounded-full bg-gray-300 dark:bg-gray-600"></div>
+<span class="text-sm font-bold text-primary">3 / 10</span>
+</div>
+<!-- Menu Button -->
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined text-[24px]">more_horiz</span>
+</button>
+</header>
+<!-- Study Card Area -->
+<div class="flex-1 flex flex-col justify-center items-center px-4 w-full relative perspective-[1000px]">
+<!-- The Card -->
+<div class="w-full relative group shadow-glass dark:shadow-glass-dark rounded-3xl overflow-hidden transition-all duration-500 transform">
+<!-- Card Background & Glass Effect -->
+<div class="absolute inset-0 glass-panel z-0"></div>
+<!-- Card Content -->
+<div class="relative z-10 flex flex-col h-full min-h-[420px]">
+<!-- Image Section (Optional Visual Context) -->
+<div class="relative h-40 w-full overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-white/90 via-transparent to-transparent dark:from-[#101622]/90 z-10"></div>
+<img class="w-full h-full object-cover opacity-80" data-alt="Abstract microscopic cellular structure visualization in blue and purple tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVWSpuoWd-cTu4WuQChWxBsbjhTFjg29UWlwAZ94l_HZXHCfS3elEDCJq-aJQWy5_15GiLcuDRfTuqRMHvsRg8N62hyP6713ObGVAXJJAGR7VITBJU0BTPf7COlLdFYcdWMSuDY0Ou1CV3aoOVRoA4NmIYZOf_L6Zbsao2zh1fu2US9xbSoI63Zx4V2MUiXopRVH4iqg2BRt7JAhTTTL5WHcafPA6PV-kkyFzRC6vRcYa4y7P3BWR2Fmp_5OmBtNUvGuRycLrAbG8"/>
+<div class="absolute top-4 left-4 z-20">
+<span class="px-2.5 py-1 rounded-lg bg-black/5 dark:bg-white/10 backdrop-blur-md text-[10px] font-bold uppercase tracking-wider text-gray-600 dark:text-gray-300 border border-black/5 dark:border-white/5">
+                                Biology 101
+                            </span>
+</div>
+</div>
+<!-- Question & Answer Container -->
+<div class="flex flex-col flex-1 px-8 pb-8 pt-2">
+<!-- Question -->
+<div class="flex-1 flex flex-col justify-center py-4">
+<h2 class="text-2xl md:text-3xl font-extrabold leading-tight tracking-tight text-[#111318] dark:text-white">
+                                The powerhouse of the cell is known as the ___________.
+                            </h2>
+<!-- Hint Button (Ghosted state since answer is revealed, or purely visual context) -->
+<div class="mt-4 flex items-center gap-2 opacity-40 grayscale pointer-events-none">
+<span class="material-symbols-outlined text-sm">lightbulb</span>
+<span class="text-xs font-bold uppercase tracking-wide">Hint available</span>
+</div>
+</div>
+<!-- Divider -->
+<div class="h-px w-full bg-gradient-to-r from-transparent via-gray-200 dark:via-gray-700 to-transparent my-2"></div>
+<!-- Answer (Revealed State) -->
+<div class="flex-1 flex flex-col justify-center items-center py-6 animate-in fade-in slide-in-from-bottom-4 duration-700">
+<p class="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-widest mb-2">Answer</p>
+<h3 class="text-3xl md:text-4xl font-black text-transparent bg-clip-text bg-gradient-to-br from-primary to-blue-400 dark:to-blue-300 text-center">
+                                Mitochondria
+                            </h3>
+<p class="mt-4 text-sm text-gray-600 dark:text-gray-400 text-center leading-relaxed">
+                                Membrane-bound cell organelles (mitochondrion, singular) that generate most of the chemical energy needed to power the cell's biochemical reactions.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- FSRS Control Dock -->
+<div class="shrink-0 px-4 pb-8 pt-4 w-full">
+<div class="grid grid-cols-4 gap-3 w-full max-w-sm mx-auto">
+<!-- Again -->
+<button class="group flex flex-col items-center justify-center h-20 rounded-2xl bg-red-50 dark:bg-red-900/10 border border-red-100 dark:border-red-900/30 active:scale-95 transition-all duration-200 hover:shadow-lg hover:shadow-red-500/10 hover:border-red-200 dark:hover:border-red-800">
+<span class="text-base font-bold text-red-600 dark:text-red-400 mb-0.5">Again</span>
+<span class="text-[10px] font-semibold text-red-400/80 dark:text-red-300/60 uppercase tracking-wider">&lt;1m</span>
+<div class="h-1 w-8 rounded-full bg-red-200 dark:bg-red-800/50 mt-1.5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</button>
+<!-- Hard -->
+<button class="group flex flex-col items-center justify-center h-20 rounded-2xl bg-orange-50 dark:bg-orange-900/10 border border-orange-100 dark:border-orange-900/30 active:scale-95 transition-all duration-200 hover:shadow-lg hover:shadow-orange-500/10 hover:border-orange-200 dark:hover:border-orange-800">
+<span class="text-base font-bold text-orange-600 dark:text-orange-400 mb-0.5">Hard</span>
+<span class="text-[10px] font-semibold text-orange-400/80 dark:text-orange-300/60 uppercase tracking-wider">2d</span>
+<div class="h-1 w-8 rounded-full bg-orange-200 dark:bg-orange-800/50 mt-1.5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</button>
+<!-- Good (Primary Action) -->
+<button class="group flex flex-col items-center justify-center h-20 rounded-2xl bg-blue-50 dark:bg-primary/10 border border-blue-100 dark:border-primary/30 active:scale-95 transition-all duration-200 hover:shadow-lg hover:shadow-blue-500/10 hover:border-blue-200 dark:hover:border-primary/50 relative overflow-hidden">
+<div class="absolute inset-0 bg-primary/5 dark:bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<span class="text-base font-bold text-primary dark:text-blue-300 mb-0.5 relative z-10">Good</span>
+<span class="text-[10px] font-semibold text-primary/70 dark:text-blue-300/60 uppercase tracking-wider relative z-10">4d</span>
+<div class="h-1 w-8 rounded-full bg-primary/30 dark:bg-primary/50 mt-1.5 relative z-10"></div>
+</button>
+<!-- Easy -->
+<button class="group flex flex-col items-center justify-center h-20 rounded-2xl bg-emerald-50 dark:bg-emerald-900/10 border border-emerald-100 dark:border-emerald-900/30 active:scale-95 transition-all duration-200 hover:shadow-lg hover:shadow-emerald-500/10 hover:border-emerald-200 dark:hover:border-emerald-800">
+<span class="text-base font-bold text-emerald-600 dark:text-emerald-400 mb-0.5">Easy</span>
+<span class="text-[10px] font-semibold text-emerald-400/80 dark:text-emerald-300/60 uppercase tracking-wider">7d</span>
+<div class="h-1 w-8 rounded-full bg-emerald-200 dark:bg-emerald-800/50 mt-1.5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</button>
+</div>
+</div>
+</main>
+<!-- Haptic feedback simulation visualization (hidden but implied by design) -->
+</body></html>

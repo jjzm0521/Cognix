@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Manual Card Editor - Cognix</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<!-- Google Fonts: Manrope -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.65);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .dark .glass-panel {
+            background: rgba(30, 41, 59, 0.65);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        /* Hide scrollbar for clean UI */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white min-h-screen flex flex-col overflow-hidden">
+<!-- Top Navigation -->
+<header class="flex items-center justify-between px-4 py-3 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md sticky top-0 z-20 border-b border-gray-100 dark:border-gray-800">
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+<h1 class="text-lg font-bold tracking-tight text-slate-900 dark:text-white">Create Card</h1>
+<div class="size-10"></div> <!-- Spacer for centering -->
+</header>
+<!-- Main Scrollable Content -->
+<main class="flex-1 overflow-y-auto no-scrollbar pb-48 relative">
+<!-- Segmented Control -->
+<div class="px-4 py-4">
+<div class="flex h-12 w-full items-center justify-center rounded-xl bg-gray-200/50 dark:bg-gray-800 p-1">
+<label class="relative flex-1 h-full cursor-pointer">
+<input checked="" class="peer sr-only" name="card_type" type="radio" value="qa"/>
+<div class="flex h-full w-full items-center justify-center rounded-lg text-sm font-semibold text-slate-500 dark:text-slate-400 peer-checked:bg-white dark:peer-checked:bg-gray-700 peer-checked:text-primary peer-checked:shadow-sm transition-all duration-200">
+                        Simple Q&amp;A
+                    </div>
+</label>
+<label class="relative flex-1 h-full cursor-pointer">
+<input class="peer sr-only" name="card_type" type="radio" value="cloze"/>
+<div class="flex h-full w-full items-center justify-center rounded-lg text-sm font-semibold text-slate-500 dark:text-slate-400 peer-checked:bg-white dark:peer-checked:bg-gray-700 peer-checked:text-primary peer-checked:shadow-sm transition-all duration-200">
+                        Cloze Deletion
+                    </div>
+</label>
+</div>
+</div>
+<!-- Inputs Section -->
+<div class="flex flex-col gap-6 px-4">
+<!-- Front Input -->
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300 ml-1">
+                    Front Side
+                </label>
+<div class="relative group">
+<textarea class="w-full min-h-[120px] rounded-xl border-0 ring-1 ring-slate-200 dark:ring-gray-700 bg-white dark:bg-gray-800 p-4 text-base text-slate-900 dark:text-white placeholder:text-slate-400 focus:ring-2 focus:ring-primary focus:outline-none resize-none transition-shadow shadow-sm" placeholder="What is the capital of France?"></textarea>
+</div>
+</div>
+<!-- Back Input -->
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300 ml-1">
+                    Back Side
+                </label>
+<div class="relative group">
+<textarea class="w-full min-h-[120px] rounded-xl border-0 ring-1 ring-slate-200 dark:ring-gray-700 bg-white dark:bg-gray-800 p-4 text-base text-slate-900 dark:text-white placeholder:text-slate-400 focus:ring-2 focus:ring-primary focus:outline-none resize-none transition-shadow shadow-sm" placeholder="Paris"></textarea>
+</div>
+</div>
+<!-- Live Preview Section -->
+<div class="pt-6 pb-4">
+<div class="flex items-center gap-2 mb-3 px-1">
+<span class="material-symbols-outlined text-primary text-sm">visibility</span>
+<h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Live Preview</h3>
+</div>
+<!-- Abstract Gradient Background for Glassmorphism Context -->
+<div class="relative w-full rounded-2xl overflow-hidden p-6 bg-gradient-to-br from-indigo-50 to-blue-100 dark:from-slate-900 dark:to-slate-800 border border-slate-200 dark:border-slate-700" data-alt="Abstract gradient background illustrating the card preview context">
+<!-- Decorative background element -->
+<div class="absolute top-0 right-0 -mr-16 -mt-16 w-64 h-64 rounded-full bg-primary/10 blur-3xl"></div>
+<!-- The Glassmorphic Card -->
+<div class="glass-panel relative rounded-xl p-6 shadow-lg min-h-[160px] flex flex-col justify-center items-center text-center">
+<p class="text-lg font-medium text-slate-800 dark:text-slate-100 mb-4">
+                            What is the capital of France?
+                        </p>
+<div class="h-px w-16 bg-slate-300 dark:bg-slate-600 my-4"></div>
+<p class="text-base text-slate-600 dark:text-slate-300">
+                            Paris
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Fixed Footer (Rich Text Toolbar + Save) -->
+<div class="fixed bottom-0 left-0 w-full bg-white/90 dark:bg-background-dark/95 backdrop-blur-xl border-t border-slate-200 dark:border-slate-800 z-30 pb-safe">
+<!-- Toolbar -->
+<div class="flex items-center gap-1 px-2 py-2 overflow-x-auto no-scrollbar">
+<button class="p-2 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-gray-700 dark:text-slate-400 transition-colors shrink-0">
+<span class="material-symbols-outlined text-[22px]">format_bold</span>
+</button>
+<button class="p-2 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-gray-700 dark:text-slate-400 transition-colors shrink-0">
+<span class="material-symbols-outlined text-[22px]">format_italic</span>
+</button>
+<button class="p-2 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-gray-700 dark:text-slate-400 transition-colors shrink-0">
+<span class="material-symbols-outlined text-[22px]">format_underlined</span>
+</button>
+<div class="w-px h-6 bg-slate-200 dark:bg-slate-700 mx-1 shrink-0"></div>
+<button class="p-2 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-gray-700 dark:text-slate-400 transition-colors shrink-0">
+<span class="material-symbols-outlined text-[22px]">image</span>
+</button>
+<button class="p-2 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-gray-700 dark:text-slate-400 transition-colors shrink-0">
+<span class="material-symbols-outlined text-[22px]">code</span>
+</button>
+<!-- Cloze Shortcut (Visual only) -->
+<button class="p-2 rounded-lg text-primary bg-primary/10 hover:bg-primary/20 transition-colors ml-auto shrink-0 flex items-center gap-1 font-mono text-sm font-bold">
+<span>{{ }}</span>
+</button>
+</div>
+<!-- Save Button Area -->
+<div class="px-4 pb-6 pt-2">
+<button class="w-full flex items-center justify-center gap-2 bg-primary hover:bg-blue-600 text-white font-bold h-12 rounded-xl shadow-lg shadow-primary/30 transition-all active:scale-[0.98]">
+<span>Save Card</span>
+<span class="material-symbols-outlined text-lg">check</span>
+</button>
+</div>
+</div>
+<!-- Padding for safe area on mobile devices at the bottom -->
+<style>
+        .pb-safe {
+            padding-bottom: env(safe-area-inset-bottom, 20px);
+        }
+    </style>
+</body></html>

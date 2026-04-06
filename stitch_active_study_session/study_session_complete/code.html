@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Study Session Complete</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1c2433",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111318] dark:text-white antialiased transition-colors duration-200">
+<div class="relative flex min-h-screen w-full flex-col overflow-hidden max-w-md mx-auto shadow-2xl bg-background-light dark:bg-background-dark">
+<!-- Header -->
+<header class="flex items-center justify-end p-6 pb-2 z-10">
+<button class="flex size-10 items-center justify-center rounded-full bg-white/50 dark:bg-white/10 hover:bg-white dark:hover:bg-white/20 transition-colors backdrop-blur-sm">
+<span class="material-symbols-outlined text-[#111318] dark:text-white" style="font-size: 24px;">close</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col items-center px-6 pt-4 pb-8 text-center justify-center">
+<!-- Hero Visual -->
+<div class="relative mb-8 group">
+<!-- Decorative Glow -->
+<div class="absolute inset-0 bg-primary/20 blur-3xl rounded-full scale-150 animate-pulse"></div>
+<!-- Main Image -->
+<div class="relative w-48 h-48 bg-center bg-no-repeat bg-cover rounded-full shadow-lg border-4 border-white dark:border-white/10" data-alt="Abstract 3D illustration of a glowing brain with confetti particles floating around it" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCpvHt8jpUp_AYp3FTCZQCfbQQZ99x6YDfe31Ofo23KTz6PQo1_OVBN8QhNoE1NSvkoHMUUYG-o5tT92NCGFBy-5q__8PHSv72KyzgweHwpTVl0GKoperHkoWcSl9RwcFkFvX546kV-l30nm1WgIMjVhRVkhZCdO56EdGUahF8kaJUfxru5uGDqifPJsP5sZ19OoiH6hSZYED_ttnzP9ygq-7-exRqO6rjgCejR_SyKGygYMFvNNc_FIL1Ee49vROP7v-DQqlAAZNE");'>
+<!-- Overlay gradient for better text contrast if needed, mostly for style here -->
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/30 to-transparent rounded-full mix-blend-overlay"></div>
+</div>
+<!-- Floating Badge -->
+<div class="absolute -bottom-2 right-4 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-md flex items-center gap-1">
+<span class="material-symbols-outlined" style="font-size: 14px;">check</span>
+                    Done
+                </div>
+</div>
+<!-- Headline Section -->
+<div class="mb-10 space-y-3">
+<h1 class="text-primary dark:text-blue-400 text-4xl font-extrabold tracking-tight leading-none">Session Complete!</h1>
+<p class="text-gray-600 dark:text-gray-300 text-lg font-normal leading-relaxed max-w-[280px] mx-auto">
+                    Your brain will thank you tomorrow.
+                </p>
+</div>
+<!-- Stats Section (Horizontal Bubbles) -->
+<div class="w-full grid grid-cols-3 gap-3 mb-8">
+<!-- Card 1: Cards Reviewed -->
+<div class="flex flex-col items-center justify-center p-4 bg-white dark:bg-surface-dark rounded-xl shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="mb-2 p-2 bg-blue-50 dark:bg-blue-900/20 rounded-full text-primary dark:text-blue-400">
+<span class="material-symbols-outlined" style="font-size: 20px;">style</span>
+</div>
+<p class="text-2xl font-bold tracking-tight text-[#111318] dark:text-white">24</p>
+<p class="text-xs text-gray-500 dark:text-gray-400 font-medium">Cards</p>
+</div>
+<!-- Card 2: Retention -->
+<div class="flex flex-col items-center justify-center p-4 bg-white dark:bg-surface-dark rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-1">
+<div class="size-2 bg-green-500 rounded-full"></div>
+</div>
+<div class="mb-2 p-2 bg-purple-50 dark:bg-purple-900/20 rounded-full text-purple-600 dark:text-purple-400">
+<span class="material-symbols-outlined" style="font-size: 20px;">psychology</span>
+</div>
+<div class="flex items-center gap-1">
+<p class="text-2xl font-bold tracking-tight text-[#111318] dark:text-white">94%</p>
+<span class="text-[10px] font-bold text-green-600 dark:text-green-400 flex items-center">
+<span class="material-symbols-outlined" style="font-size: 12px;">arrow_upward</span>2%
+                        </span>
+</div>
+<p class="text-xs text-gray-500 dark:text-gray-400 font-medium">Retention</p>
+</div>
+<!-- Card 3: Streak -->
+<div class="flex flex-col items-center justify-center p-4 bg-white dark:bg-surface-dark rounded-xl shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="mb-2 p-2 bg-orange-50 dark:bg-orange-900/20 rounded-full text-orange-500 dark:text-orange-400">
+<span class="material-symbols-outlined" style="font-size: 20px;">local_fire_department</span>
+</div>
+<p class="text-2xl font-bold tracking-tight text-[#111318] dark:text-white">12</p>
+<p class="text-xs text-gray-500 dark:text-gray-400 font-medium">Day Streak</p>
+</div>
+</div>
+</main>
+<!-- Footer Actions -->
+<footer class="p-6 pt-0 space-y-3">
+<button class="w-full bg-primary hover:bg-blue-700 active:scale-[0.98] transition-all text-white font-bold text-lg h-14 rounded-full shadow-lg shadow-blue-500/25 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" style="font-size: 20px;">add_circle</span>
+                +5 More Cards
+            </button>
+<button class="w-full bg-transparent hover:bg-gray-100 dark:hover:bg-white/5 active:scale-[0.98] transition-all text-primary dark:text-blue-400 font-semibold text-lg h-14 rounded-full border-2 border-transparent hover:border-gray-200 dark:hover:border-white/10 flex items-center justify-center">
+                Back to Home
+            </button>
+</footer>
+</div>
+</body></html>
